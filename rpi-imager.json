@@ -87,39 +87,39 @@
       "icon": "https://repo.pcplayer.org/images/pCP_sm.png",
       "subitems": [
         {
-          "name": "piCorePlayer 11.0.0-rc2 - 64bit",
-          "description": "piCorePlayer 11.0.0-rc2 - 64bit OS",
+          "name": "piCorePlayer 17.0.0-rc4 - 32bit",
+          "description": "piCorePlayer 17.0.0-rc4 - 32bit OS",
           "website": "https://pcplayer.org",
-          "url": "https://repo.pcplayer.org/insitu/piCorePlayer11.0.0-rc2/piCorePlayer11.0.0-rc2-64Bit.img.xz",
+          "url": "https://repo.pcplayer.org/insitu/piCorePlayer17.0.0-rc4/piCorePlayer17.0.0-rc4.img.xz",
           "icon": "https://repo.pcplayer.org/images/pCP.png",
-          "release_date": "2025-11-23",
-          "extract_size": 213909504,
-          "extract_sha256": "729fd1fa82d1c6817b2ce831bfc7e744ebbcaf0f035cb672f8e181a21e3a2494",
-          "image_download_size": 89021776,
-          "image_download_sha256": "7407627d0c04351388e63dd75a27a1f42b654cab4d06b7c0045313f57bc78780",
-          "devices": [
-            "pi5-64bit",
-            "pi4-64bit",
-            "pi3-64bit"
-          ],
-          "init_format": "none"
-        },
-        {
-          "name": "piCorePlayer 11.0.0-rc2 - 32bit",
-          "description": "piCorePlayer 11.0.0-rc2 - 32bit OS",
-          "website": "https://pcplayer.org",
-          "url": "https://repo.pcplayer.org/insitu/piCorePlayer11.0.0-rc2/piCorePlayer11.0.0-rc2.img.xz",
-          "icon": "https://repo.pcplayer.org/images/pCP.png",
-          "release_date": "2025-11-23",
-          "extract_size": 213909504,
-          "extract_sha256": "9e7ebc9a81cd9ad9b68b8b4a2cdc43a45c0295a8e8785ec802905cd9014a1cc1",
-          "image_download_size": 97389808,
-          "image_download_sha256": "56c8bbd55dfa17c7dda09afdff43061b685396bc5fcf95af8390b5151c283521",
+          "release_date": "2026-12-28",
+          "extract_size": 226492416,
+          "extract_sha256": "69439840328cefb624b90a50f1d7949db367eebfc38d0068a8f79332e2dea8a5",
+          "image_download_size": 98815704,
+          "image_download_sha256": "35e10529b7c374d5934429c2eeb2c11868b52c3fadf12be6ffe6d311e240c745",
           "devices": [
             "pi4-32bit",
             "pi3-32bit",
             "pi2-32bit",
             "pi1-32bit"
+          ],
+          "init_format": "none"
+        },
+        {
+          "name": "piCorePlayer 17.0.0-rc4 - 64bit",
+          "description": "piCorePlayer 17.0.0-rc4 - 64bit OS",
+          "website": "https://pcplayer.org",
+          "url": "https://repo.pcplayer.org/insitu/piCorePlayer17.0.0-rc4/piCorePlayer17.0.0-rc4-64Bit.img.xz",
+          "icon": "https://repo.pcplayer.org/images/pCP.png",
+          "release_date": "2026-12-28",
+          "extract_size": 226492416,
+          "extract_sha256": "5720070c86076471e5192a01a80a59d43c69b93df8951d212562f2b52ff25568",
+          "image_download_size": 105627576,
+          "image_download_sha256": "f80aefe5eb5710eb983b8c34eb441339b830ef19d967bdf5f5d94bcba744598b",
+          "devices": [
+            "pi5-64bit",
+            "pi4-64bit",
+            "pi3-64bit"
           ],
           "init_format": "none"
         }
