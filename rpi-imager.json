@@ -80,6 +80,50 @@
           "init_format": "none"
         }
       ]
+    },
+    {
+      "name": "piCorePlayer Test Images",
+      "description": "piCorePlayer Development/Test Releases",
+      "icon": "https://repo.pcplayer.org/images/pCP_sm.png",
+      "subitems": [
+        {
+          "name": "piCorePlayer 11.0.0-rc2 - 64bit",
+          "description": "piCorePlayer 11.0.0-rc2 - 64bit OS",
+          "website": "https://pcplayer.org",
+          "url": "https://repo.pcplayer.org/insitu/piCorePlayer11.0.0-rc2/piCorePlayer11.0.0-rc2-64Bit.img.xz",
+          "icon": "https://repo.pcplayer.org/images/pCP.png",
+          "release_date": "2025-11-23",
+          "extract_size": 213909504,
+          "extract_sha256": "729fd1fa82d1c6817b2ce831bfc7e744ebbcaf0f035cb672f8e181a21e3a2494",
+          "image_download_size": 89021776,
+          "image_download_sha256": "7407627d0c04351388e63dd75a27a1f42b654cab4d06b7c0045313f57bc78780",
+          "devices": [
+            "pi5-64bit",
+            "pi4-64bit",
+            "pi3-64bit"
+          ],
+          "init_format": "none"
+        },
+        {
+          "name": "piCorePlayer 11.0.0-rc2 - 32bit",
+          "description": "piCorePlayer 11.0.0-rc2 - 32bit OS",
+          "website": "https://pcplayer.org",
+          "url": "https://repo.pcplayer.org/insitu/piCorePlayer11.0.0-rc2/piCorePlayer11.0.0-rc2.img.xz",
+          "icon": "https://repo.pcplayer.org/images/pCP.png",
+          "release_date": "2025-11-23",
+          "extract_size": 213909504,
+          "extract_sha256": "9e7ebc9a81cd9ad9b68b8b4a2cdc43a45c0295a8e8785ec802905cd9014a1cc1",
+          "image_download_size": 97389808,
+          "image_download_sha256": "56c8bbd55dfa17c7dda09afdff43061b685396bc5fcf95af8390b5151c283521",
+          "devices": [
+            "pi4-32bit",
+            "pi3-32bit",
+            "pi2-32bit",
+            "pi1-32bit"
+          ],
+          "init_format": "none"
+        }
+      ]
     }
   ]
 }

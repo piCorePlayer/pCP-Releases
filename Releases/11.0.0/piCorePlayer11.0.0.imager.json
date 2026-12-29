@@ -1,0 +1,19 @@
+        {
+          "name": "piCorePlayer 11.0.0 - 32bit",
+          "description": "piCorePlayer 11.0.0 - 32bit OS",
+          "website": "https://pcplayer.org",
+          "url": "https://repo.pcplayer.org/insitu/piCorePlayer11.0.0/piCorePlayer11.0.0.img.xz",
+          "icon": "https://repo.pcplayer.org/images/pCP.png",
+          "release_date": "2025-12-05",
+          "extract_size": 213909504,
+          "extract_sha256": "d9ae25d2c3f8ed2e9a16d89931d0d4687d65b0ad0bc241fc6c1b898c8f912081",
+          "image_download_size": 107528316,
+          "image_download_sha256": "e5909ee568014a1e9ed1213a1f10a4802746e4dab712db80f48bec42da0bb1a4",
+          "devices": [
+            "pi4-32bit",
+            "pi3-32bit",
+            "pi2-32bit",
+            "pi1-32bit"
+          ],
+          "init_format": "none"
+        }
