@@ -17,7 +17,8 @@ def version_key(version):
     # A final release is newer than its pre-releases, and rc10 is newer than rc2.
     parts = tuple(
         (1, int(p), "") if p.isdigit() else (0, 0, p)
-        for p in re.findall(r"\d+|[A-Za-z]+", suffix or "")
+        # Letters compare alphabetically, ignoring case: b1 is older than rc1.
+        for p in re.findall(r"\d+|[a-z]+", (suffix or "").lower())
     )
     return tuple(map(int, numbers)), suffix is None, parts
 
