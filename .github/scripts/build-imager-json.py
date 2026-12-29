@@ -48,6 +48,10 @@ def main():
     top, previous, testing = [], [], []
     for folder in folders:
         key = version_key(folder.name)
+        numbers, final, _ = key
+        # Hide pre-releases of any version that has already been released.
+        if not final and (numbers, True) <= current_key[:2]:
+            continue
         target = top if key == current_key else previous if key < current_key else testing
         target.extend(load_images(folder))
 
