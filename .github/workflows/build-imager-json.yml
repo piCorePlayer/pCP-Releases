@@ -1,0 +1,43 @@
+name: Build rpi-imager.json
+
+on:
+  push:
+    branches: [Master]
+    paths:
+      - "Releases/**"
+      - "release"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-imager-json-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Branch head, not the triggering commit, so queued runs don't build stale data.
+          ref: ${{ github.ref }}
+
+      - name: Build and validate
+        run: |
+          python3 .github/scripts/build-imager-json.py > "$RUNNER_TEMP/rpi-imager.json"
+          jq -e '.os_list | length > 0' "$RUNNER_TEMP/rpi-imager.json" > /dev/null
+          jq . "$RUNNER_TEMP/rpi-imager.json" > rpi-imager.json
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- rpi-imager.json; then
+            echo "rpi-imager.json is unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rpi-imager.json
+          git commit -m "Rebuild rpi-imager.json"
+          git pull --rebase
+          git push
