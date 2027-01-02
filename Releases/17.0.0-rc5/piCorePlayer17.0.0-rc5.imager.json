@@ -6,9 +6,9 @@
         "icon": "https://repo.pcplayer.org/images/pCP.png",
         "release_date": "2027-01-02",
         "extract_size": 226492416,
-        "extract_sha256": "7d16bfff38882ceb8b983faaa16881721b5ecf4babb492f0ce851b9645bdb35a",
-        "image_download_size": 98833600,
-        "image_download_sha256": "cdf0d8b4e428de3d9fbc2ae238ea1a5085a323e04635189a7c6190ba315f1b67",
+        "extract_sha256": "2937a5ca1f0a8f52f225fb531a2c4d56dc2d8b4bba692e27ca68c76f3c4351b4",
+        "image_download_size": 99177788,
+        "image_download_sha256": "4088e667067f18360ba861fbc9619e51928a2d7e227d0467c8539098d8a77b33",
         "devices": ["pi4-32bit", "pi3-32bit", "pi2-32bit", "pi1-32bit"],
         "init_format": "none"
     }
