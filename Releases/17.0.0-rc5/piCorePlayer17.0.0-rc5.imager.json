@@ -1,0 +1,14 @@
+    {
+        "name": "piCorePlayer 17.0.0-rc5 - 32bit",
+        "description": "piCorePlayer 17.0.0-rc5 - 32bit OS",
+        "website": "https://pcplayer.org",
+        "url": "https://repo.pcplayer.org/insitu/piCorePlayer17.0.0-rc5/piCorePlayer17.0.0-rc5.img.xz",
+        "icon": "https://repo.pcplayer.org/images/pCP.png",
+        "release_date": "2027-01-02",
+        "extract_size": 226492416,
+        "extract_sha256": "7d16bfff38882ceb8b983faaa16881721b5ecf4babb492f0ce851b9645bdb35a",
+        "image_download_size": 98833600,
+        "image_download_sha256": "cdf0d8b4e428de3d9fbc2ae238ea1a5085a323e04635189a7c6190ba315f1b67",
+        "devices": ["pi4-32bit", "pi3-32bit", "pi2-32bit", "pi1-32bit"],
+        "init_format": "none"
+    }
